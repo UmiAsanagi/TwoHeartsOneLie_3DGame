@@ -42,7 +42,6 @@ Code comments are written in Malay. The 3D models, textures, audio and voices ar
 ## Credits
 
 - **Director, story, characters and game design:** Hasif
-- **Made with AI:** built with the help of Claude (Anthropic) for code, 3D models, animation, drawings, music, sound effects and Japanese lines
 - **Voices:** VOICEVOX (九州そら as Karuko, 四国めたん as Ruka)
 - **Fonts:** Nunito and Yeseva One (SIL Open Font License 1.1), DejaVu Sans
 
